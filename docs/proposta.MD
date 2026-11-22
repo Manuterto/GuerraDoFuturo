@@ -1,7 +1,7 @@
 # Proposta Inicial do Jogo
 
 O projeto consiste em um jogo 2D de ação estilo Doom desenvolvido em Python com a biblioteca Pygame. 
-Ambientado em um mundo pós-apocalíptico dominado por uma Inteligência Artificial hostil, o jogador controla um sobrevivente que precisa avançar por vários labirintos e atirar para destruir ondas de robôs inimigos. O jogo utiliza mecânicas diretas e viáveis para o prazo do projeto — movimentação horizontal, pulo simples, disparos em linha reta, sistema de colisões, pontuação e controle de vidas — garantindo uma experiência dinâmica e funcional. 
+Ambientado em um mundo pós-apocalíptico dominado por uma Inteligência Artificial hostil, o jogador controla um sobrevivente que precisa avançar por vários labirintos e atirar para destruir ondas de robôs inimigos. O jogo utiliza mecânicas diretas e viáveis para o prazo do projeto, garantindo uma experiência dinâmica e funcional. 
 
 
 
