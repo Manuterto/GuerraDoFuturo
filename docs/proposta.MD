@@ -1,7 +1,7 @@
 # Proposta Inicial do Jogo
 
-O projeto consiste em um jogo 2D de ação e progressão lateral (side-scroller shooter) desenvolvido em Python com a biblioteca Pygame. 
-Ambientado em um mundo pós-apocalíptico dominado por uma Inteligência Artificial hostil, o jogador controla um sobrevivente que precisa avançar por um cenário em ruínas e atirar para destruir ondas de robôs inimigos. O jogo utiliza mecânicas diretas e viáveis para o prazo do projeto — movimentação horizontal, pulo simples, disparos em linha reta, sistema de colisões, pontuação e controle de vidas — garantindo uma experiência dinâmica e funcional. 
+O projeto consiste em um jogo 2D de ação estilo Doom desenvolvido em Python com a biblioteca Pygame. 
+Ambientado em um mundo pós-apocalíptico dominado por uma Inteligência Artificial hostil, o jogador controla um sobrevivente que precisa avançar por vários labirintos e atirar para destruir ondas de robôs inimigos. O jogo utiliza mecânicas diretas e viáveis para o prazo do projeto — movimentação horizontal, pulo simples, disparos em linha reta, sistema de colisões, pontuação e controle de vidas — garantindo uma experiência dinâmica e funcional. 
 
 
 
@@ -25,10 +25,11 @@ Como esse tema se relaciona com o jogo?
 O tema define diretamente os obstáculos e a progressão da partida: o jogador enfrenta ondas de robôs autônomos coordenados por uma IA central que tomou o planeta. Para avançar pelo território devastado e sobreviver, é preciso gerenciar disparos e eliminar os sentinelas mecânicos que bloqueiam o caminho até o núcleo de controle.
 
 #4. Tipo de jogo
-Tipo escolhido: Jogo de tiro e progressão lateral (Run and Gun / Side-Scroller Shooter 2D).
+Tipo escolhido: Boomer shooter.
 
 #5. Descrição geral do jogo
-Descrição: Na tela, aparece um cenário urbano em ruínas visto de lado, com deslocamento horizontal da esquerda para a direita. O jogador controla um sobrevivente armado que precisa caminhar para frente enquanto robôs controlados pela IA surgem pelo caminho tentando interceptá-lo. O desafio consiste em desviar das investidas ou disparos inimigos e atirar nos robôs para abrir passagem e acumular pontos.
+Descrição: Na tela, surge um complexo urbano devastado e banhado em fogo e metal retorcido, estruturado como uma sequência implacável de labirintos industriais, bunkers e ruínas em múltiplos níveis, visto de lado com deslocamento horizontal da esquerda para a direita. O jogador controla um sobrevivente brutalmente armado com escopetas de cano duplo e rifles de plasma, que precisa atravessar cada setor labiríntico e escapar vivo enquanto hordas de máquinas assassinas controladas por uma IA corrompida emergem das sombras para caçá-lo e bloquear sua fuga. O desafio consiste em navegar pelos corredores claustrofóbicos sob perseguição constante, esquivar-se freneticamente de rajadas de laser e investidas mecânicas em espaços apertados, e explodir os robôs em uma chuva de faíscas e sucata para abrir caminho à força até a saída de cada labirinto e acumular pontos de massacre.
+
 
 #6. Objetivo do jogador
 Objetivo: Avançar pelo percurso pós-apocalíptico destruindo os robôs inimigos até alcançar o final da fase (ou atingir a pontuação necessária) sem perder todas as vidas.
@@ -60,7 +61,7 @@ Itens ou objetos de interação (se houver): Kits de reparo/vida ou recarga de m
 Pontuação, vidas, tempo ou progresso: Contador de vidas no canto superior esquerdo, placar de pontos no canto superior direito e barra ou indicador de distância percorrida.
 
 #11. Controles previstos
-Controles: Teclas A / D ou Setas Esquerda / Direita para andar para trás e para frente; Barra de Espaço (ou clique esquerdo do mouse) para atirar; tecla W ou Seta para Cima caso seja implementado pulo simples para desviar.
+Controles: Setas Esquerda / Direita para andar para trás e para frente; Barra de Espaço para atirar..
 
 #12. Principais dificuldades esperadas
 Dificuldade 1: Programar as colisões entre os tiros, os robôs e o personagem.
