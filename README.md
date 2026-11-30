@@ -1,64 +1,110 @@
-# Nome do Jogo
+# GUERRA DO FUTURO
 
-Projeto final da disciplina de Introdução a Algoritmos/Programação, desenvolvido com Python e Pygame.
+**Projeto Final – Introdução a Algoritmos/Programação**
 
-Este repositório é um template para os grupos da disciplina. A proposta é começar com uma base funcional e evoluir o jogo ao longo do semestre.
+Jogo desenvolvido em Python utilizando a biblioteca Pygame.
 
 ## Integrantes do grupo
 
-- Nome do integrante 1
-- Nome do integrante 2
-- Nome do integrante 3
-- Nome do integrante 4
-
-## Estrutura do projeto
-
-- `main.py`: ponto de entrada da aplicação.
-- `src/`: código-fonte principal do jogo (loop, regras, sprites e dados).
-- `assets/`: imagens, fontes e sons.
-- `data/`: arquivos persistentes (recorde/ranking).
-- `tests/`: testes unitários com `pytest`.
-- `docs/`: documentação do projeto, incluindo proposta inicial.
+- Manuela Terto
+- Davi Alves
+- Kennedy Pereira
+- Luanna Rodrigues
 
 ## Descrição do jogo
 
-Descreva brevemente a ideia principal do jogo.
+*Simulation Breaker* é um jogo de ação e sobrevivência ambientado em um mundo pós-apocalíptico dominado pela inteligência artificial.
 
-Exemplo:
+A humanidade foi derrotada pelas máquinas, e o mundo passou a ser controlado por uma inteligência artificial que mantém os últimos sobreviventes presos em simulações. O jogador assume o papel de um personagem que tenta escapar desse sistema, enfrentando agentes de inteligência artificial espalhados por diferentes labirintos.
 
-> O jogo consiste em controlar um personagem que deve coletar moedas e evitar obstáculos. O jogador ganha pontos ao coletar itens e perde vidas ao colidir com obstáculos. A partida termina quando o tempo acaba ou quando o jogador perde todas as vidas.
+Para conquistar sua liberdade, será necessário atravessar três labirintos, eliminar todos os agentes inimigos de cada fase e encontrar a porta de saída.
+
+Ao concluir os três desafios, o jogador finalmente consegue escapar da simulação e descobre o verdadeiro mundo exterior: um cenário pós-apocalíptico devastado pela guerra entre humanos e máquinas.
 
 ## Objetivo do jogador
 
-Explique o que o jogador precisa fazer para vencer ou avançar no jogo.
+O objetivo principal é escapar da simulação criada pela inteligência artificial.
 
-Exemplo:
+Para isso, o jogador deverá:
 
-> O objetivo é coletar a maior quantidade possível de itens antes que o tempo acabe, evitando colisões com os obstáculos.
+1. Explorar os três labirintos utilizando a câmera para visualizar e percorrer o cenário.
+2. Encontrar e eliminar todos os agentes de inteligência artificial presentes em cada fase.
+3. Liberar a porta de saída após derrotar todos os inimigos.
+4. Atravessar a saída para avançar ao próximo labirinto.
+5. Sobreviver até o último estágio e escapar definitivamente da simulação.
+
+## Fases do jogo
+
+O jogo possui três fases, organizadas em ordem crescente de dificuldade.
+
+### Fase 1 – O Despertar
+
+O jogador inicia sua jornada dentro do primeiro labirinto, descobrindo que está preso em uma simulação controlada por uma inteligência artificial.
+
+- Menor quantidade de agentes inimigos.
+- Labirinto com estrutura mais simples.
+- Introdução à movimentação e ao sistema de combate.
+- A porta de saída é liberada após eliminar todos os agentes.
+
+### Fase 2 – Zona de Contenção
+
+Após escapar do primeiro labirinto, o jogador chega a uma área de segurança controlada por agentes mais perigosos.
+
+- Maior quantidade de inimigos.
+- Labirinto mais complexo.
+- Maior dificuldade para explorar o ambiente e eliminar os agentes.
+- A saída continua bloqueada até que todos os inimigos sejam derrotados.
+
+### Fase 3 – Núcleo da Inteligência Artificial
+
+O último desafio acontece no centro de controle da inteligência artificial, onde o sistema concentra seus mecanismos de defesa.
+
+- Maior dificuldade entre as três fases.
+- Maior quantidade de agentes.
+- Labirinto mais desafiador.
+- Última oportunidade de derrotar os agentes e alcançar a saída.
+
+Após eliminar todos os inimigos e atravessar a última porta, o jogador recebe uma mensagem informando que conseguiu escapar da simulação. Em seguida, é apresentado ao mundo exterior, um ambiente pós-apocalíptico devastado pelo domínio das máquinas.
 
 ## Regras do jogo
 
-Liste as principais regras do jogo.
-
-Exemplo:
-
-- O jogador se movimenta usando as setas do teclado.
-- Cada item coletado aumenta a pontuação.
-- Colidir com um obstáculo reduz a quantidade de vidas.
-- A partida termina quando o jogador perde todas as vidas ou quando o tempo acaba.
+- O jogador deve explorar o labirinto e eliminar todos os agentes de inteligência artificial.
+- Os agentes inimigos são representados por uma lista de coordenadas no código.
+- O jogador utiliza o teclado para controlar a câmera e visualizar o cenário.
+- Os disparos são realizados pressionando a tecla espaço.
+- Os tiros devem atingir os agentes para eliminá-los.
+- A porta de saída permanece bloqueada enquanto existir algum agente vivo na fase.
+- Quando todos os agentes forem eliminados, a saída é liberada.
+- Ao atravessar a porta, o jogador avança automaticamente para a próxima fase.
+- Cada fase apresenta um nível de dificuldade superior ao anterior.
+- O jogo termina quando o jogador atravessa a saída do terceiro labirinto e consegue escapar da simulação.
 
 ## Controles
 
-Informe as teclas ou comandos utilizados no jogo.
+| Tecla | Ação |
+|---|---|
+| Seta para cima (↑) | Movimentar a câmera para cima |
+| Seta para baixo (↓) | Movimentar a câmera para baixo |
+| Seta para esquerda (←) | Movimentar a câmera para a esquerda |
+| Seta para direita (→) | Movimentar a câmera para a direita |
+| Espaço | Atirar contra os agentes |
+| ESC | Sair do jogo |
 
-Exemplo:
+## Tecnologias utilizadas
 
-- Seta para cima: mover para cima
-- Seta para baixo: mover para baixo
-- Seta para esquerda: mover para esquerda
-- Seta para direita: mover para direita
-- Espaço: realizar ação
-- ESC: sair do jogo
+- **Python:** linguagem de programação utilizada no desenvolvimento.
+- **Pygame:** biblioteca responsável pela criação da interface gráfica, movimentação, câmera, colisões e mecânicas do jogo.
+
+## Estrutura do projeto
+
+O projeto está organizado da seguinte maneira:
+
+- `main.py`: ponto de entrada da aplicação.
+- `src/`: contém o código-fonte principal do jogo, incluindo o loop principal, regras, movimentação, combate, sprites e dados das fases.
+- `assets/`: contém imagens, fontes e sons utilizados no jogo.
+- `data/`: arquivos persistentes, como recordes e rankings, caso implementados.
+- `tests/`: contém os testes unitários desenvolvidos com pytest.
+- `docs/`: documentação do projeto, incluindo a proposta inicial.
 
 ## Como executar o projeto
 
@@ -66,26 +112,40 @@ Exemplo:
 
 ```bash
 git clone LINK_DO_REPOSITORIO
+```
+
+### 2. Acessar a pasta do projeto
+
+```bash
 cd NOME_DA_PASTA
+```
+
+### 3. Instalar as dependências
+
+```bash
 pip install -r requirements.txt
+```
+
+### 4. Executar o jogo
+
+```bash
 python main.py
 ```
 
 ## Como executar os testes
 
+Para executar os testes automatizados utilizando pytest, utilize:
+
 ```bash
 python -m pytest
 ```
 
-## Checklist mínimo para entrega
+## Considerações finais
 
-- Preencher este README com nome final, descrição real, regras e controles do jogo.
-- Atualizar `docs/proposta.MD` com a proposta do grupo.
-- Garantir que o jogo executa com `python main.py`.
-- Garantir que os testes passam com `pytest`.
+*Simulation Breaker* foi desenvolvido como projeto final da disciplina de Introdução a Algoritmos/Programação, com o objetivo de aplicar os conhecimentos adquiridos durante o semestre na construção de um jogo utilizando Python e Pygame.
 
-## Observações para os alunos
+O projeto trabalha conceitos fundamentais de programação, como listas, coordenadas, estruturas condicionais, estruturas de repetição, funções, colisões e organização de código.
 
-- Mantenham o código organizado em módulos pequenos e com responsabilidade clara.
-- Comentem partes importantes da lógica, principalmente regras do jogo.
-- Registrem decisões técnicas no README do grupo ao longo do desenvolvimento.
+Além dos aspectos técnicos, o jogo apresenta uma narrativa de ficção científica que aborda a dominação da inteligência artificial e a luta pela liberdade em um mundo controlado por máquinas.
+
+**Derrote os agentes. Atravesse os labirintos. Quebre a simulação.**
