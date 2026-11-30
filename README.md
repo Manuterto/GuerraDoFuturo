@@ -13,7 +13,8 @@ Jogo desenvolvido em Python utilizando a biblioteca Pygame.
 
 ## Descrição do jogo
 
-*Simulation Breaker* é um jogo de ação e sobrevivência ambientado em um mundo pós-apocalíptico dominado pela inteligência artificial.
+*Guerra do Futuro
+* é um jogo de ação e sobrevivência ambientado em um mundo pós-apocalíptico dominado pela inteligência artificial.
 
 A humanidade foi derrotada pelas máquinas, e o mundo passou a ser controlado por uma inteligência artificial que mantém os últimos sobreviventes presos em simulações. O jogador assume o papel de um personagem que tenta escapar desse sistema, enfrentando agentes de inteligência artificial espalhados por diferentes labirintos.
 
